@@ -1,0 +1,7 @@
+# third-party documents kept for local reference only, not for redistribution
+sources/
+# run records and logs: kept locally, not published
+*run_meta*.json
+*.log
+*_log.txt
+log.txt

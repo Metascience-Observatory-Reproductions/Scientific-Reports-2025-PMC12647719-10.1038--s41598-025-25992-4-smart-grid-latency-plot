@@ -1,0 +1,15 @@
+Attribute,NumMissing,Min,Median,Max,Mean,Std
+Timestamp,0,2023-01-01 00:00:00,2023-01-21 19:30:00,2023-02-11 15:00:00,2023-01-21 19:30:00,288:49:09
+Source_IP,0,(Categorical IP addresses),,,,
+Destination_IP,0,(Categorical IP addresses),,,,
+Port,0,21,5266,9978,5132.8,2944.3
+Protocol,0,(Categorical Protocol strings),,,,
+Packet_Size,0,64,764.50,1499,777.2760,415.4012
+Duration,0,0.1031,49.3202,99.9558,49.4110,28.6116
+Attack_Type,0,(Categorical Attack names),,,,
+Is_Attack,0,0,0,1,0.2020,0.4017
+Packet_Loss,0,0.0012,2.4118,4.9973,2.4627,1.4453
+Latency,0,1.2004,242.7763,499.4534,242.5482,142.2984
+Throughput,0,0.1243,47.1993,99.6994,48.4000,28.1265
+Jitter,0,0.1026,24.9230,49.9753,24.9687,14.2241
+Authentication_Failure,0,0,0,1,0.1000,0.3002
